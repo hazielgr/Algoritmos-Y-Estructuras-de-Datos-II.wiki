@@ -28,4 +28,23 @@ En el texto se guarda el codigo, en Heap y Stack se guardan variables, estos dos
 
 * El programador tiene (en C) el malloc(asignar memoria), calloc(asignar memoria), realloc(reacomodar memoria) y free(liberar memoria) para hablar con el heap.
 * Si un método no libera el espacio en memoria las variables se quedan reservadas haciendo perdida de memoria.
+* El sistema operativo compacta(burst) la memoria para no tenerla fragmentada y así poder tener separado el espacio utilizado y el espacio disponible(ordenado), pero es un proceso costoso.
 
+**Cuando usar heap?**
+
+* Cuando se debe asignar grandes bloques de memoria.
+* Cuando se necesita una variable por largo tiempo.
+* Si hay estructuras que van a crecer dinamicamente, por ejemplo listas.
+* Ventaja del heap es que podemos administrar el espacio de memoria.
+* Desventaja es que se necesita mas trabajo debido a la gestión
+* Desventaja es que al ser hecho por programador es fácil cometer errores.
+
+**Cuando usar stack?**
+
+* Cuando son variables pequeñas y bien conocido 
+* cuando las variables no van a crecer de forma dinámica
+* Cuando las variables solo son usadas en su propio scope.
+* Ventaja es conveniente porque es espacio de memoria temporal
+* Ventaja porque es mas simple para el programador
+* Desventaja es que el tiempo de vida de las variable es muy corto
+* Desventaja por comunicación restringida debido a que no hay gestión de variables.
