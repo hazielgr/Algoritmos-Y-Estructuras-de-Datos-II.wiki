@@ -1,3 +1,9 @@
+**Martes 3 de Marzo**
+-
+* Repaso de materia
+* Empezamos materia nueva
+* Patrones de diseno
+
 **Jueves 5 de Marzo**
 -
 * Iniciamos con quiz.
@@ -57,7 +63,7 @@
    * **Consecuencias:**
       * Permite sobre-escribir el comportamiento del adaptado.
       * No funciona cuando queremos adaptar una clase y todas su subclases.
-* **Comportamiento:**
+* **Comportamiento**
    1. **Observer**
    * **Propósito:** Definir una dependencia 1...*, cuando un objeto cambia algo en su estado, los otros objetos son notificados por este.
    * **Colaboraciones:** El subject concreto notifica a sus observadores cuando un cambio ocurre que pueda cambiar el estado de los observadores.
