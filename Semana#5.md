@@ -4,8 +4,14 @@
 * Repaso de materia de la semana pasada.
 * Actividad recreativa(ninja) propuesta por companero.
 
+**Jueves 12 de Marzo**
+-
+* Profe entra nota quiz#1
+* Repaso de materia de la semana pasada.
+* Actividad recreativa(ninja) propuesta por companero.
 
 **Materia**
+-
 * **Testing**: Proceso para control de calidad. Se debe probar codigo para no dejar errores que se acumulas y se vuelven muy caros, es mejor hacerlo durante el proceso de desarrollo.
 * **Test-Driven Development:** Pruebas antes de realizar el codigo real.
 * Hay dos tipos de testing:
@@ -29,3 +35,4 @@
    * **Needless repetition:** Componentes que se repiten en muchas partes, no modularidad.
    * **Opacity:** codigo que es muy dificil de entender y no expresa su intencion real.
 * Existen principios de diseno para evitar esos "olores".
+
