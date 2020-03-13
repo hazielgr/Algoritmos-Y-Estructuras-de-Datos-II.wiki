@@ -6,9 +6,9 @@
 
 **Jueves 12 de Marzo**
 -
-* Profe entra nota quiz#1
-* Repaso de materia de la semana pasada.
-* Actividad recreativa(ninja) propuesta por companero.
+* Actividad de repaso(kahoot).
+* Materia nueva.
+* Paso de quiz#2 para el proxio martes.
 
 **Materia**
 -
@@ -33,6 +33,45 @@
    * **Viscosity**: 
    * **Needless complexity:** contiene elementos que no son utiles. Caracteristica lindas que nadie usa.
    * **Needless repetition:** Componentes que se repiten en muchas partes, no modularidad.
-   * **Opacity:** codigo que es muy dificil de entender y no expresa su intencion real.
+   * **Opacity:** codigo que es muy difícil de entender y no expresa su intención real.
 * Existen principios de diseno para evitar esos "olores".
 
+* Un algoritmo es un conjunto finito y preciso para ejecutar instrucciones computacionales y resolver un problema. Dan una solución en una cantidad de tiempo de finito. Y tiene características como:
+   * Finito: Termina después de realizar cierta cantidad de pasos.
+   * No ambiguo: no hay posibles interpretaciones.
+   * Tiene input y output.
+   * Tiene que ser efectivo(y no necesariamente efectivo).
+   * Deterministic/Uniqueness: El resultado siempre debe ser el mismo con el mismo conjunto de entrada.
+* El lenguaje natural es ambiguo mientras que el pseudocodigo no tambien se puede usar lenguaje formal(lo malo es que se necesita mucho conocimiento para entenderlo).
+* Otra forma de representar un algoritmo es utilizando diagrama de flujo
+* El análisis de algoritmo es una metodología para estimar el consumo de recursos de un algoritmo. Esto para comparar un algoritmo con otros y tambien para evaluar su 
+   * Los evaluamos para clasificar problemas y algoritmos por dificultad.
+   * Predecir rendimiento, compararlos y mejorarlos.
+   * Para entender los algoritmos y mejorar su implementacion
+* Factores que afectan Run Timen:
+   * Compiler.
+   * Computer system.
+   * Programing language.
+   * Operating system.
+   * Developer
+   * Size of input
+* Time(CPU) y Space(Disk/Memory) pueden ser caracteristicas para evalular rendimiento de algoritmos. Tambien:
+  * Network Bandwidth
+  * Disk space
+  * Peripherical objects
+* Modelo empirico: Benchmarck,(mucho margen de error, a lo que salga)
+* Simulational: simulated data, test cases,(no se pueden definir todos los casos de prueba)
+* Analiticos: evaluan tiempo y espacio.
+* En la mayoria de casos el modelo matematico es que nos servira mas.
+
+* Complejidad computacional: Clasificar problemas computacionales segun su dificultad ya sea por **complejidad en tiempo** y **complejidad de espacio**.
+* Time Complexity: clasifica el tiempo que toma un algoritmo, respresenta el algoritmo como una funcion de entrada. Se enfoca en las operaciones dominantes. Es estimado contando las instrucciones elementales. Analiza el crecimiento.
+* Clock speed: la frecuencia a la cual el cpu is running.
+* Elementary instruction: instrucciones que siempre toman la misma cantidad de tiempo independientemente del tamano del input.
+* La variable "T" denota el tiempo requerido para ejecutar instrucciones elementales.
+* Operaciones elementales: 
+   * Basic arithmetic operators (+,-,/...)
+   * Bitwise operators (<<,>>)
+   * Logical operators (==,!=, and, or ..)
+   * Asigment operators
+   * Jumps (return, llamdas a funcion)
