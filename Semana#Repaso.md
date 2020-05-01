@@ -4,6 +4,14 @@
 * Repaso de materia de las ultimas semanas.
 * Gestión de memoria.
 
+**Jueves 30 de Abril**
+-
+* UML
+* Patrones de Diseno
+* Calidad de software
+* Repaso OOP
+* Kahoot sobre materia de clase anterior
+
 **Materia**
 -
 * **Gestion de Memoria**
@@ -15,5 +23,6 @@
    * Stack y Heap.
    * Pointers (casi siempre para el heap)
 
-* **TEMA#2**
+* **UML**
+   * Diagramas y Modelos
 
