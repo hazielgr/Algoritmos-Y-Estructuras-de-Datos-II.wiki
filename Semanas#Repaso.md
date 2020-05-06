@@ -12,6 +12,11 @@
 * Repaso OOP
 * Kahoot sobre materia de clase anterior
 
+**Martes 5 de Mayo**
+-
+* Inicio de clase con kahoot para repasar materia anterior
+
+
 **Materia**
 -
 * **Gestion de Memoria**
@@ -25,4 +30,15 @@
 
 * **UML**
    * Diagramas y Modelos
+   
+* **Patrones de Diseno**
+   * Creational, Structural, behavioral
+
+* **Calidad de Software**
+   * Requirimiento Funcional  y  Requirimiento No funcional.
+   * Quality Model
+   * External and Internal Quality (existen métricas para cada características).
+   * Desing Smells.
+   * Testing (intento de encontrar errores, pruebas White/Black Box).
+   * Unit testing.
 
