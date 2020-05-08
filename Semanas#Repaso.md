@@ -16,6 +16,13 @@
 -
 * Inicio de clase con kahoot para repasar materia anterior
 
+**Jueves 7 de Mayo**
+-
+* Hicimos grupos de 3
+* Iniciamos clase con kahoot para repaso
+
+
+
 
 **Materia**
 -
@@ -42,3 +49,15 @@
    * Testing (intento de encontrar errores, pruebas White/Black Box).
    * Unit testing.
 
+
+* **Algoritmo**
+   * Finito, preciso, inputo/output, deterministic (recibe una entrada y siempre misma salida), effectiveness.
+   * Diagramas para facilitar el entendimiento.
+   * Analisis de algoritmo es una metologia para estimar el consumo de recursos de un algoritmo, nos permite comparar, clasificar, mejorar y evaluar un algoritmo.
+   * Good measures y Bad measures.
+      * Empirical (Benchmark)
+      * Simulational(Simulated data, test cases).
+      * Analytical (mathematical model = time and space)
+
+* **Complejidad computacional** -> En tiempo: clasificar la cantidad de tiempo que tarda cada algoritmo.
+    * Instrucciones elementales: siempre tarda lo mismo independiente del input (T).
