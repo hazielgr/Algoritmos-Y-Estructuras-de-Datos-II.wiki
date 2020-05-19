@@ -8,9 +8,9 @@
 
 
 **Jueves 14 de Mayo.**
-
-*
-*
+-
+* Kahoot para repasar materia
+* Algoritmos de busqueda
 *
 
 **Materia**
@@ -21,3 +21,10 @@
    * Es preciso, finito, input/output, no es ambiguo y efectivo.
    * Hay factores que afectan el tiempo de ejecucion de un algoritmo.
    * Se utiliza el analisis empirico y el analisis teorico de algoritmos para medirlos.
+
+* **Algoritmos de busqueda**
+   * Sequential search
+   * Binary search
+   * Interpolation search
+   * Hashing
+   * Pathfinding
