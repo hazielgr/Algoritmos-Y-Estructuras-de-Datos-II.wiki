@@ -77,8 +77,8 @@ Un arreglo es un bloque contiguo de memoria.
 
 **Referencias**
 Es practicamente lo mismo que un puntero
-Paso de parametros por valor: El que hace el llamado no ve reflejado los cambios.
-Paso de parametros por referencia: El que hace el llamado si ve reflejado los cambios del método que utiliza para variable.
+* Paso de parametros por valor: El que hace el llamado no ve reflejado los cambios.
+* Paso de parametros por referencia: El que hace el llamado si ve reflejado los cambios del método que utiliza para variable.
 
 
 
