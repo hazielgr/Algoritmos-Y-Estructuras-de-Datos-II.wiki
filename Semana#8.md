@@ -1,0 +1,20 @@
+**Martes 26 de Mayo**
+-
+* Último repaso de Pthfinding(A*)
+* Iniciamos con el tema de Diseño de Algorítmos
+* Tarea: Buscar ejemplos de algorítmos divide y vencerás
+
+**JUeves 28 de Mayo**
+-
+* 
+*
+
+**Materia**
+-
+* Entender el problema(Diseno de Algoritmos).
+   * Pienso en posibles algorítmos
+   * Evaluo las soluciones mediante análisis de algorítmos
+    Algorítmos
+   * Divide y vencerás: Tomar problema grande y dividirlo en partes, como la búsqueda binaria o merge sort
+   * Cooley–Tukey Fast Fourier Transform algorithm: Descomponer una frecuencia
+
