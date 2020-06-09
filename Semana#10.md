@@ -1,17 +1,15 @@
-**Martes 19 de Mayo.**
+**Martes 9 de Junio**
 -
-* Iniciamos clase con kahoot para repaso de materia.
-* Nuevos lineamientos para evaluación sincrónica.
-* Actividad en grupos mediante zoom.
-* Actividad #1 del portafolio.
+* Inicio de clase con quiz sobre dynamic programming, backtracking y divide y venceras.
+* Repaso materia semana pasada.
 
-**Jueves 21 de Mayo.**
+**Jueves 11 de Junio**
 -
 * 
-* 
-*
 
 **Materia**
 -
-* **Algoritmos de búsqueda**
-   * 
+* Continuacion de algoritmos geneticos.
+   * Random population = first generation.
+   * Fitness, selected, combined, discarted.
+   * Puede suceder mutacion o inversion despues del crossover.
