@@ -4,7 +4,7 @@
 * Iniciamos con el tema de Diseño de Algorítmos
 * Tarea: Buscar ejemplos de algorítmos divide y vencerás
 
-**JUeves 28 de Mayo**
+**Jueves 28 de Mayo**
 -
 * 
 *
