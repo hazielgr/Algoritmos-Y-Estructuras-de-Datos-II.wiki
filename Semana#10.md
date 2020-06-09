@@ -13,3 +13,5 @@
    * Random population = first generation.
    * Fitness, selected, combined, discarted.
    * Puede suceder mutacion o inversion despues del crossover.
+   * Un algoritmo genetico se finaliza cuando se encuentran individuos muy cercanos a los que buscamos y tambien cuando se detecta que los individuos no estan teniendo cambios geneticos o cuando no se encuentra la solucion(no llegamos a lo que buscamos).
+   * 
