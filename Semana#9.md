@@ -5,7 +5,7 @@
 * Actividad individual de rellenar tabla utilizando dynamic programming.
 * Actividad en grupos para encontrar alguna aplicacion de dynamic programming diferente de las vistas en clases.
 
-**Jueves 2 de Junio**
+**Jueves 4 de Junio**
 -
 * Actividad en grupos de zoom en donde cada grupo hace resumen del examen.
 * Repaso de dynamic programming, backtracking y divide and conquer
