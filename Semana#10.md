@@ -6,6 +6,7 @@
 **Jueves 11 de Junio**
 -
 * Explicacion del proyecto#2
+* Continuacion materia vista en la clase pasada.
 
 **Materia**
 -
