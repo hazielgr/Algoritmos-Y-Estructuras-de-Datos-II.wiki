@@ -6,10 +6,4 @@
 
 **Jueves 18 de Junio**
 -
-*
-*
-
-**Materia**
--
-* 
-*
+* Reunión en grupos de trabajo del proyecto#2 para ir mostrando al profe avances del mismo
