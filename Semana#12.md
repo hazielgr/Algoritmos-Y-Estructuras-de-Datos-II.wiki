@@ -12,4 +12,10 @@
 
 
 **Materia**
-- 
+* Almacenamiento primario = RAM
+* Almacenamiento secundario = Disco duro, sdd, removable usb...
+* Principal diferencia entre almacenamiento principal y secundario es que una tiene espacio, pero es mas lenta mientras que la otra es rapida, pero poco almacenamiento.
+* Hard Disk Drive: No volatil
+* RAM: Volatil
+* Disco duro formado por platos, platos dormados por pistas, las pistas estan formadas por sectores y estos almacenan información. Un conjunto de sectores de varios platos se llaman cluster.
+* Cabezas de escritura o lectura convierten bits impulsos electromagneticos y tambien permiten traducir pulsos en codigo binario para manipular la informacion.
