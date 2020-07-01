@@ -10,6 +10,7 @@
 
 **Materia**
 -
+**Disk Array**
 * Raid 0: No tolera erores, acceso paralelo y necesita minimo 2 discos.
 * Raid 1: Mirroring, No parity, No stripping, información se guarda idénticamente en ambos discos, mínimo 2 discos y redundancia (para tener tolerancia a fallos).
 * Raid 2: Bit level stiping, no se usan comunmente.
