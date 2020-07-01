@@ -17,4 +17,4 @@
 * Raid 4: Block level striping, es equivalente a raid 5, pero con diferente que toda la información de paridad se almacena en un solo disco, cada disco opera de forma independiente, input/output de forma paralela.
 * Raid 5: Block level striping, paridad distribuida, tolerancia a fallos, requiere dos discos, buen rendimiento, buena redundancia, rapidas lecturas, pero escrituras lentas.
 * Raid 6: Block level striping, double distribuited parity.
-* Raid 10(raid unocero o raid01): Minimo 4 discos, excelente rendimiento, excelente redundancia, bueno para app criticas.
+* Raid 10(raid 1+0 o raid01): Minimo 4 discos, excelente rendimiento, excelente redundancia, bueno para app criticas.
