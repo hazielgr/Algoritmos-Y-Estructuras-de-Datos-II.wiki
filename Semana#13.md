@@ -5,7 +5,8 @@
 
 **Jueves 2 de Julio**
 -
-* ....
+* Quiz #8.
+
 
 
 **Materia**
