@@ -1,6 +1,11 @@
 **Martes 28 de Julio**
 -
-* Repaso rapido
+* Repaso rápido de clase anterior
+* 
+
+**Jueves 30 de Julio**
+-
+* Quiz#10 del curso
 
 **Materia**
 -
