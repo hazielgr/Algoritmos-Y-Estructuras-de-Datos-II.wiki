@@ -1,3 +1,8 @@
+**Martes 21 de Julio**
+-
+* Repaso rapido de materia de la semana pasada.
+* Finalizamos materia de comprension
+
 **Jueves 23 de Julio**
 -
 * Quiz sobre algoritmos de comprensión.
