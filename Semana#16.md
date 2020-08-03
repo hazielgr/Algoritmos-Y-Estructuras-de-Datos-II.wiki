@@ -9,6 +9,9 @@
 
 **Materia**
 -
-* Select = atributos que queremos traer.
-* From = de la tabla que queremos obtener datos.
-* Where = columnas que cumplen condiciones.
+* Select = atributos que queremos traer (atributo)
+* From = de la tabla que queremos obtener datos (tabla)
+* Where = columnas que cumplen condiciones (condicion)
+* Insert = Insert into(tabla).
+* Delete = Delete from(table)where(condicion).
+* Update = Update(tabla) set(argumento) where(condicion).
